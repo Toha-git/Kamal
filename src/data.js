@@ -15,7 +15,7 @@ export const profile = {
   linkedin: '',
   github: '',
   cvPath: '',
-  portraitPath: '/kamal-portrait.jpg',
+  portraitPath: `${import.meta.env.BASE_URL}kamal-portrait.jpg`,
 }
 
 export const skillGroups = [
