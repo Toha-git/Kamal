@@ -2,6 +2,8 @@
 
 A responsive React portfolio for Md. Kamal Ahmed Sayshob, built with Vite, Tailwind CSS, Lucide icons and Framer Motion.
 
+Live site: https://toha-git.github.io/Kamal/
+
 ## Run locally
 
 ```bash
